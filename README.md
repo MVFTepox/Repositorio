@@ -1,6 +1,6 @@
 # Portafolio de Mario Fraire
 
-Portafolio personal de Mario Valentín Fraire Tépox, desarrollador Full-Stack Jr. en Torreón, Coahuila. Reúne proyectos web y móviles, casos de UX/UI, un cortometraje animado en 3D, diseño gráfico y videojuegos.
+Portafolio personal de Mario Valentín Fraire Tépox, desarrollador Full-Stack Jr.. Reúne proyectos web y móviles, casos de UX/UI, un cortometraje animado en 3D, diseño gráfico y videojuegos.
 
 ## Tecnologías
 

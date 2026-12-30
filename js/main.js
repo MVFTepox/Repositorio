@@ -57,7 +57,7 @@ if(window.gsap&&!quieto){
   gsap.timeline({defaults:{ease:'power4.out'}}).from('.hero h1 span',{yPercent:60,opacity:0,duration:.9,stagger:.09}).from('.hero .ld',{y:24,opacity:0,duration:.7,stagger:.08},.35).from('.yo',{yPercent:18,opacity:0,duration:1},.1).from('.v1,.v2',{scale:.4,opacity:0,duration:.9,stagger:.12},.4).from('.lg',{scale:0,duration:.7,stagger:.1,ease:'back.out(2)'},.7);
   if(matchMedia('(hover:hover)').matches){const q=$$('[data-p]').map(e=>[+e.dataset.p,gsap.quickTo(e,'x',{duration:.9,ease:'power3'}),gsap.quickTo(e,'y',{duration:.9,ease:'power3'})]);
     $('.hero').addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;q.forEach(([p,a,b])=>{a(x*p);b(y*p)})})}
-  $$('.ing,.cg article').forEach(a=>gsap.from(a,{y:50,opacity:0,duration:.7,ease:'power3.out',clearProps:'all',scrollTrigger:{trigger:a,start:'top 94%'}}));
+  $$('.per h2,.per .en,.per .cu,.ing,.cg article').forEach(a=>gsap.from(a,{y:50,opacity:0,duration:.7,ease:'power3.out',clearProps:'all',scrollTrigger:{trigger:a,start:'top 94%'}}));
   $$('.gan').forEach(g=>gsap.from(g.querySelectorAll('.fi div'),{scaleX:0,duration:1,stagger:.2,delay:.25,ease:'power3.inOut',scrollTrigger:{trigger:g,start:'top 88%'}}));
   $$('.fa').forEach(f=>gsap.from(f.querySelectorAll('li'),{scale:.6,opacity:0,duration:.5,stagger:.04,ease:'back.out(1.7)',clearProps:'all',scrollTrigger:{trigger:f,start:'top 90%'}}));
 }
